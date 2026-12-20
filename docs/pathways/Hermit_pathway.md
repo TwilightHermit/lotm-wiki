@@ -2,7 +2,7 @@
 
 *One or two lines of flavor about this Pathway.*
 
-**Officially obtained:** Church of the Evernight Goddess
+**Officially obtained:** 
 
 ## Sequences
 
