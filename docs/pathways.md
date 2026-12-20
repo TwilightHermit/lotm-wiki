@@ -21,3 +21,5 @@ A Pathway is a path of ten Sequences, from Sequence 9 up to Sequence 0. Choose a
 [White Tower Pathway](pathways/White_Tower_pathway.md)
 
 [Paragon (Savant) Pathway](pathways/Paragon_pathway.md)
+
+[Death Pathway](pathways/Death_pathway.md)
