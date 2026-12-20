@@ -1,4 +1,4 @@
-# Seer Pathway
+# Fool Pathway
 
 *One or two lines of flavor about this Pathway.*
 
