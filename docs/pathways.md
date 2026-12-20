@@ -6,7 +6,7 @@ A Pathway is a path of ten Sequences, from Sequence 9 up to Sequence 0. Choose a
 
 [Black Emperor Pathway](pathways/Black_Emperor_pathway.md)
 
-[Seer Pathway](pathways/Seer_pathway.md)
+[Fool Pathway](pathways/Fool_pathway.md)
 
 [Monster Pathway](pathways/Monster_pathway.md)
 
