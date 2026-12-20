@@ -13,3 +13,5 @@ A Pathway is a path of ten Sequences, from Sequence 9 up to Sequence 0. Choose a
 [Abyss Pathway](pathways/Abyss_pathway.md)
 
 [Tyrant Pathway](pathways/Tyrant_pathway.md)
+
+[Visionary (Spectator) Pathway](pathways/Visionary_Pathway.md)
