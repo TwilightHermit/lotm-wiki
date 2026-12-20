@@ -40,7 +40,7 @@
 <div class="spoiler-title">Potion Ingredients</div>
 <div class="spoiler-hint">Click this once you have discovered them in your campaign, or if your DM allows it.</div>
 <div class="spoiler-body" markdown>
-\Large Main Ingredients
+## Main Ingredients
 * 10 milliliters Lavos Squid's Blood.
 * 50-gram Star Crystal.
 
