@@ -15,7 +15,7 @@
 | 5 | Puppeteer | 3 | ✘ |
 | 4 | ... | 4 | ✘ |
 | 3 | ... | 4 | ✘ |
-| 2 | ... | 5 | ✘ |
+| 2 | Miracle Invoker | 5 | ✘ |
 | 1 | ... | 6 | ✘ |
 | 0 | ... | 6 | ✘ |
 
@@ -173,7 +173,7 @@ Write the ingredients here.
 </div>
 </div>
 
-## Sequence 2: ...
+## Sequence 2: Miracle Invoker
 
 **Abilities:**
 
