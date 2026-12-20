@@ -17,3 +17,5 @@ A Pathway is a path of ten Sequences, from Sequence 9 up to Sequence 0. Choose a
 [Visionary (Spectator) Pathway](pathways/Visionary_Pathway.md)
 
 [Hermit Pathway](pathways/Hermit_pathway.md)
+
+[White Tower Pathway](pathways/White_Tower_pathway.md)
