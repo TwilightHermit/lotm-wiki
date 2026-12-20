@@ -12,7 +12,7 @@
 | 8 | Clown | 2 | |
 | 7 | Magician | 3 | |
 | 6 | Faceless | 3 | |
-| 5 | Puppeteer | 3 | ✘ |
+| 5 | Marionettist | 3 | ✘ |
 | 4 | ... | 4 | ✘ |
 | 3 | ... | 4 | ✘ |
 | 2 | Miracle Invoker | 5 | ✘ |
@@ -160,7 +160,7 @@ Or
 </div>
 </div>
 
-## Sequence 5: Puppeteer
+## Sequence 5: Marionettist
 
 **Abilities:**
 
@@ -179,6 +179,20 @@ Write the acting method here.
 <div class="spoiler-hint">Click this once you have discovered them in your campaign, or if your DM allows it.</div>
 <div class="spoiler-body" markdown>
 Write the ingredients here.
+</div>
+</div>
+
+<div class="spoiler" markdown>
+<div class="spoiler-title">Advancement Ritual</div>
+<div class="spoiler-hint">Click this once you have discovered it in your campaign, or if your DM allows it.</div>
+<div class="spoiler-body" markdown>
+## Advancement Ritual
+Consume potion amidst the singing of mermaids.
+
+## Ritual Essence
+The mermaid's singing is meant for neutralizing and balancing. Otherwise, most Faceless are unable to resist the corrosion of their own Spirit Body Threads by the Marionettist potion. They would directly lose control.[22]
+
+In theory, as long as there's a voice or Beyonder power with similar effects, they can be used to replace a mermaid's singing, such as an Ocean Songster.
 </div>
 </div>
 
