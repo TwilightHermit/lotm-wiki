@@ -190,7 +190,7 @@ Write the ingredients here.
 Consume potion amidst the singing of mermaids.
 
 ## Ritual Essence
-The mermaid's singing is meant for neutralizing and balancing. Otherwise, most Faceless are unable to resist the corrosion of their own Spirit Body Threads by the Marionettist potion. They would directly lose control.[22]
+The mermaid's singing is meant for neutralizing and balancing. Otherwise, most Faceless are unable to resist the corrosion of their own Spirit Body Threads by the Marionettist potion. They would directly lose control.
 
 In theory, as long as there's a voice or Beyonder power with similar effects, they can be used to replace a mermaid's singing, such as an Ocean Songster.
 </div>
