@@ -30,9 +30,8 @@
 <div class="spoiler-hint">Click this once you have discovered it in your campaign, or if your DM allows it.</div>
 <div class="spoiler-body" markdown>
 * A Seer possesses reverence toward fate.
-* To help others interpret revelations and guide them in a better direction; yet 
-  
-constantly maintain one's fear and respect towards fate. One cannot be too egoistical, too proud, or blindly believe one's interpretations.
+* To help others interpret revelations and guide them in a better direction; yet constantly maintain one's fear and respect towards fate. One cannot be too egoistical, too proud, or blindly believe one's interpretations.
+
 * Divination isn't all-powerful.
 </div>
 </div>
@@ -65,9 +64,7 @@ Or
 <div class="spoiler-title">Acting Method</div>
 <div class="spoiler-hint">Click this once you have discovered it in your campaign, or if your DM allows it.</div>
 <div class="spoiler-body" markdown>
-* Although being capable of knowing a little about fate, one remains helpless towards fate; therefore, one
-  
-might as well use a smiling face to hide all the pain, sorrow, confusion, and depression.
+* Although being capable of knowing a little about fate, one remains helpless towards fate; therefore, one might as well use a smiling face to hide all the pain, sorrow, confusion, and depression.
 </div>
 </div>
 
