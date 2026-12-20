@@ -13,7 +13,7 @@
 | 7 | Werewolf | 3 | |
 | 6 | Zombie | 3 | |
 | 5 | Wraith | 3 | |
-| 4 | | 4 | |
+| 4 | Puppet | 4 | |
 | 3 | | 4 | |
 | 2 | | 5 | |
 | 1 | | 6 | ✘ |
@@ -129,7 +129,7 @@ Write the ingredients here.
 </div>
 </div>
 
-## Sequence 4: ...
+## Sequence 4: Puppet
 
 **Abilities:**
 
