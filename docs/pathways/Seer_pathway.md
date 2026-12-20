@@ -43,7 +43,9 @@
 ## Main Ingredients
 * 10 milliliters Lavos Squid's Blood.
 * 50-gram Star Crystal.
+
 Or
+
 * A Seer Beyonder Characteristic.
 ## Supplementary Ingredients
 * 100 milliliters of Purified Water.
@@ -75,7 +77,9 @@ Or
 ## Main Ingredients
 * A crystal of a matured Hornacis Gray Mountain Goat Horn.
 * A Human-Faced Rose Complete Stalk.
+
 Or
+  
 * A Clown Beyonder Characteristic.
 ## Supplementary Ingredients
 * 80 milliliters of Purified Water.
@@ -111,7 +115,9 @@ Or
 ## Main Ingredients
 * 1 True Root of a Mist Treant.
 * All the spinal fluid of a Dark Patterned Black Panther.
+
 Or
+
 * A Magician Beyonder Characteristic.
 ## Supplementary Ingredients
 * 60 milliliters of Purified Water.
@@ -142,7 +148,9 @@ Write the acting method here.
 ## Main Ingredients
 * A Mutated pituitary gland of a Thousand-faced Hunter.
 * A Human-Skined Shadow's Characteristic.
+
 Or
+
 * A Faceless Beyonder Characteristic.
 ## Supplementary Ingredients
 * 80 milliliters of a Thousand-faced Hunter's Blood.
