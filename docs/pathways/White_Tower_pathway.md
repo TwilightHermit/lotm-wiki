@@ -1,4 +1,4 @@
-# White_Tower_Pathway
+# White Tower Pathway
 
 *One or two lines of flavor about this Pathway.*
 
